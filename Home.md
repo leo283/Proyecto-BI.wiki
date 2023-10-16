@@ -15,4 +15,4 @@ Link: https://www.youtube.com/watch?v=xh6KiapXfj4
 
 
 ### Datos con etiquetas:
-En la carpeta data, el archivo llamado Predicted.csv
+[Datos Predecidos](https://github.com/leo283/Proyecto-BI/blob/main/data/Predicted.csv)
