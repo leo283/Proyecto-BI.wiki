@@ -13,3 +13,6 @@
 
 Link: https://www.youtube.com/watch?v=xh6KiapXfj4
 
+
+### Datos con etiquetas:
+En la carpeta data, el archivo llamado Predicted.csv
