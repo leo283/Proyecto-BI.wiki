@@ -1,0 +1,12 @@
+# Proyecto 1 Etapa 1
+
+### Integrantes:
+- German Moreno
+- Santiago Ayala
+- Alan Fonseca 
+
+### Documento asociado:
+
+[Documento Proyecto 1 Etapa 1.pdf](https://github.com/leo283/Proyecto-BI/files/12911572/Documento.Proyecto.1.Etapa.1.pdf)
+
+### Video asociado:
